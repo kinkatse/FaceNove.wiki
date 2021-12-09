@@ -4,7 +4,7 @@ FaceNove is a social media application clone of Facebook. It permits users to vi
 
 ## 1. Hosting on Heroku (0.5 Days)
 
-## 2. New account creation, login, and guest/demo login (2 Days)
+## 2. New account creation, login, and guest/demo login (1 Day)
 * Users can sign up, log in, log out
 * Users are restricted from creating, liking, posting or commenting unless logged in
 * Users that are restricted can use a demo login to try the site
@@ -20,7 +20,7 @@ FaceNove is a social media application clone of Facebook. It permits users to vi
 * Users can edit or delete posts or comments
 * Users can like/unlike posts and comments
 
-## 5. Friending (1.5 Days)
+## 5. Friending (2 Days)
 * Users have friends shown on page
 * Users can send and receive friend requests
 * Users can accept or reject friend requests
